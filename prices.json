@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T05:33:42Z",
+  "updated": "2027-01-01T14:33:51Z",
   "note": "Prices are indicative. CIF = FOB + freight + 0.5% insurance. Contact us for firm quotes.",
   "fob": {
     "pepper_brazil_black_asta570": {
-      "price": 5350.0,
+      "price": 5200.0,
       "unit": "USD/MT",
       "source": "IPC (ipcnet.org)",
       "grade": "Brazil Black Pepper ASTA 570"
@@ -31,38 +31,38 @@
   "cif": {
     "pepper": {
       "dubai": {
-        "fob": 5350.0,
+        "fob": 5200.0,
         "freight": 85,
-        "insurance": 26.75,
-        "cif": 5462.0,
+        "insurance": 26.0,
+        "cif": 5311.0,
         "dest": "dubai"
       },
       "singapore": {
-        "fob": 5350.0,
+        "fob": 5200.0,
         "freight": 110,
-        "insurance": 26.75,
-        "cif": 5487.0,
+        "insurance": 26.0,
+        "cif": 5336.0,
         "dest": "singapore"
       },
       "lagos": {
-        "fob": 5350.0,
+        "fob": 5200.0,
         "freight": 120,
-        "insurance": 26.75,
-        "cif": 5497.0,
+        "insurance": 26.0,
+        "cif": 5346.0,
         "dest": "lagos"
       },
       "jakarta": {
-        "fob": 5350.0,
+        "fob": 5200.0,
         "freight": 130,
-        "insurance": 26.75,
-        "cif": 5507.0,
+        "insurance": 26.0,
+        "cif": 5356.0,
         "dest": "jakarta"
       },
       "guangzhou": {
-        "fob": 5350.0,
+        "fob": 5200.0,
         "freight": 105,
-        "insurance": 26.75,
-        "cif": 5482.0,
+        "insurance": 26.0,
+        "cif": 5331.0,
         "dest": "guangzhou"
       }
     },
